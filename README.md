@@ -6,7 +6,7 @@ The page at [six7.pw](https://six7.pw/) and [six7media.net](https://six7media.ne
 - `footer.json` holds the footer's words. `python3 build.py` writes the finished pages to `dist/`, with the footer dated by the last commit.
 - `python3 test.py` checks them.
 
-The art is original, drawn for this page. The two fonts are embedded and cut down to the letters in the text, so new words in the sign need them cut again (`python3 -m fontTools.subset <font>.woff2 --text='…' --flavor=woff2`).
+The art is original, drawn for this page. The two fonts are embedded and cut down to the letters in the text, so new words in the sign need them cut again (`python3 -m fontTools.subset <font>.woff2 --text='…' --flavor=woff2`). The sign's heading uses a copy of Marcellus, whose designer reserved the name, so after cutting it run `python3 scripts/rename_font.py <in>.woff2 <out>.woff2 'Six7 Titles'`.
 
 ## License
 

@@ -4,8 +4,8 @@
 
 Both are embedded in `src/index.html`, cut down to the letters in the text. The files come from Fontsource 5.3.1.
 
-- Marcellus: copyright 2012 Brian J. Bonislawsky DBA Astigmatic.
-- Alegreya Sans: copyright 2013 The Alegreya Sans Project Authors.
+- Six7 Titles, a cut-down copy of Marcellus: Copyright (c) 2012, Brian J. Bonislawsky DBA Astigmatic (AOETI) (astigma@astigmatic.com), with Reserved Font Names "Marcellus". The designer reserved the name for the unchanged font, so the copy has its own.
+- Alegreya Sans: Copyright 2013 The Alegreya Sans Project Authors (https://github.com/huertatipografica/Alegreya-Sans).
 
 They are licensed under the SIL Open Font License, Version 1.1:
 
