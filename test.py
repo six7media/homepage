@@ -25,6 +25,10 @@ class HomepageTests(unittest.TestCase):
             loads = re.findall(r'<(?:link|img|iframe)[^>]*(?:href|src)="([^"]*)"|url\(([^)#][^)]*)\)', page)
             self.assertTrue(all((a or b).startswith('data:') for a, b in loads), name)
 
+    def test_the_cut_down_marcellus_has_its_own_name(self):
+        self.assertNotIn('Marcellus', self.pages['index.html'])
+        self.assertIn('font-family:"Six7 Titles"', self.pages['index.html'])
+
     def test_the_duck_leads_to_a_random_article(self):
         self.assertIn('<a class="duck" href="https://en.wikipedia.org/wiki/special:random" rel="noreferrer"', self.pages['index.html'])
 
